@@ -1,0 +1,16 @@
+nav {
+   background-color: #1e8255; 
+}
+
+.nav-link{
+    color: white;
+}
+
+img {
+    width: 110%;
+    height: auto;
+}
+
+h1 {
+    font-size: 2rem;
+}
